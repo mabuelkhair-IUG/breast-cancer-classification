@@ -1,0 +1,5 @@
+model,train_accuracy,test_accuracy,accuracy_gap,train_f1_malignant,test_f1_malignant,f1_gap
+Logistic Regression,0.9890,0.9825,0.0066,0.9852,0.9762,0.0090
+ANN,0.9824,0.9737,0.0087,0.9765,0.9647,0.0118
+Logistic + SMOTE,0.9912,0.9649,0.0263,0.9882,0.9535,0.0347
+ANN + SMOTE,0.9912,0.9649,0.0263,0.9882,0.9535,0.0347

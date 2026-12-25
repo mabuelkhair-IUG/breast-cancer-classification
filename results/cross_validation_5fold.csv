@@ -1,0 +1,5 @@
+model,accuracy_mean,accuracy_std,precision_malignant_mean,precision_malignant_std,recall_malignant_mean,recall_malignant_std,f1_malignant_mean,f1_malignant_std
+Logistic Regression,0.978,0.010,0.977,0.021,0.965,0.029,0.970,0.013
+ANN,0.969,0.013,0.965,0.022,0.953,0.024,0.959,0.017
+Logistic + SMOTE,0.976,0.013,0.966,0.033,0.971,0.019,0.968,0.017
+ANN + SMOTE,0.967,0.010,0.954,0.028,0.959,0.024,0.956,0.013

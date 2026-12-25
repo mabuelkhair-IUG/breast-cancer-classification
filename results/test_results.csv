@@ -1,0 +1,5 @@
+model,accuracy,precision_malignant,recall_malignant,f1_malignant,roc_auc_malignant,false_negatives,false_positives
+Logistic Regression,0.9825,0.9762,0.9762,0.9762,0.9954,1,1
+ANN,0.9737,0.9535,0.9762,0.9647,0.9967,1,2
+Logistic + SMOTE,0.9649,0.9318,0.9762,0.9535,0.9954,1,3
+ANN + SMOTE,0.9649,0.9318,0.9762,0.9535,0.9967,1,3
