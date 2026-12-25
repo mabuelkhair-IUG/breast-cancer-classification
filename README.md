@@ -15,8 +15,6 @@ breast-cancer-classification/
 │   ├── test_results.csv          # test-set metrics for the four models
 │   ├── overfitting_check.csv     # train vs. test scores
 │   └── cross_validation_5fold.csv
-├── presentation/
-│   └── slides.pdf            # the slides used in the video walkthrough
 ├── requirements.txt
 └── README.md
 ```
@@ -77,7 +75,7 @@ As the course requires, here is where I used an AI assistant (Claude, by Anthrop
 - **Writing:** drafting the explanations in the notebook, this README and the conclusions, which I reviewed and edited.
 - **Presentation:** designing the slides and drafting my speaking notes for the video.
 
-I ran the final notebook myself, checked that every number in the README and the slides matches its output, and I can explain every part of the code.
+I ran the final notebook myself, checked that every number in the README matches its output, and I can explain every part of the code.
 
 ## Setup
 
