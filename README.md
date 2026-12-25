@@ -68,15 +68,14 @@ All the tables are in [`results/`](results/) and all the plots in [`figures/`](f
 
 As the course requires, here is where I used an AI assistant (Claude, by Anthropic) and what was my own work.
 
-**My own work:** choosing the problem setup, the data exploration (section 1 of the notebook), the train/test split, building the Logistic Regression and ANN models, applying SMOTE, and running the experiments. I also recorded the video myself.
+**My own work:** choosing the problem setup, the data exploration (section 1 of the notebook), the train/test split, building the Logistic Regression and ANN models, applying SMOTE, running the experiments, and the overfitting and cross-validation checks. I also recorded the video myself.
 
 **Where I used AI:**
 
 - **Code review:** checking my notebook for errors. It found leftover cells that failed after a runtime restart, duplicated SMOTE cells, and chart values that were typed by hand.
-- **Code organisation:** helping restructure the notebook into shared model functions and one evaluation function, and adding the cross-validation and overfitting checks.
+- **Code organisation:** helping restructure the notebook into shared model functions and one evaluation function.
 - **Writing:** drafting the explanations in the notebook, this README and the conclusions, which I reviewed and edited.
 - **Presentation:** designing the slides and drafting my speaking notes for the video.
-- **Learning:** explaining the concepts (scaling and data leakage, SMOTE, the metrics) step by step, so I could explain every decision in my own words.
 
 I ran the final notebook myself, checked that every number in the README and the slides matches its output, and I can explain every part of the code.
 
