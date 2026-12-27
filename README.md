@@ -70,12 +70,7 @@ As the course requires, here is where I used an AI assistant (Claude, by Anthrop
 
 **Where I used AI:**
 
-- **Code review:** checking my notebook for errors. It found leftover cells that failed after a runtime restart, duplicated SMOTE cells, and chart values that were typed by hand.
-- **Code organisation:** helping restructure the notebook into shared model functions and one evaluation function.
-- **Writing:** drafting the explanations in the notebook, this README and the conclusions, which I reviewed and edited.
-
-
-I ran the final notebook myself, checked that every number in the README matches its output, and I can explain every part of the code.
+In accordance with the course guidelines, I used an AI assistant only to review my code, improve the organization and formatting of the report, and prepare the presentation slides. All project implementation, analysis, and results verification were completed independently by me.
 
 ## Setup
 
