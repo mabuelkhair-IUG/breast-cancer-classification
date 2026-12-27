@@ -64,12 +64,6 @@ All the tables are in [`results/`](results/) and all the plots in [`figures/`](f
 
 ## Use of AI tools
 
-As the course requires, here is where I used an AI assistant (Claude, by Anthropic) and what was my own work.
-
-**My own work:** choosing the problem setup, the data exploration (section 1 of the notebook), the train/test split, building the Logistic Regression and ANN models, applying SMOTE, running the experiments, and the overfitting and cross-validation checks. I also recorded the video myself.
-
-**Where I used AI:**
-
 In accordance with the course guidelines, I used an AI assistant only to review my code, improve the organization and formatting of the report, and prepare the presentation slides. All project implementation, analysis, and results verification were completed independently by me.
 
 ## Setup
